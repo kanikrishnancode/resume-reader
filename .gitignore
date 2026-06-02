@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+resume_automation.db
+Resume_Master.xlsx
